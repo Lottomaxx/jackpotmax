@@ -38,6 +38,7 @@
 {"datum":"25.03.2026","zahlen":[7,12,29,30,46,49],"superzahl":5}
   ],
   "samstag": [
+{"datum":"28.11.2026","zahlen":[10,13,15,27,35,45],"superzahl":3},     
 {"datum":"21.11.2026","zahlen":[9,18,36,40,41,49],"superzahl":1},    
 {"datum":"14.11.2026","zahlen":[11,15,17,32,39,49],"superzahl":3},    
 {"datum":"07.11.2026","zahlen":[6,9,19,45,47,48],"superzahl":8},        
@@ -72,8 +73,7 @@
 {"datum":"18.04.2026","zahlen":[18,28,34,37,44,48],"superzahl":4},
 {"datum":"11.04.2026","zahlen":[17,23,32,33,34,46],"superzahl":0},
 {"datum":"04.04.2026","zahlen":[6,15,18,23,28,48],"superzahl":2},
-{"datum":"28.03.2026","zahlen":[5,20,24,33,34,42],"superzahl":1},
-{"datum":"21.03.2026","zahlen":[2,7,19,24,29,43],"superzahl":2}
+{"datum":"28.03.2026","zahlen":[5,20,24,33,34,42],"superzahl":1}
   ],
   "dienstag": [
     {"zahlen":[22,32,35,36,40],"euro":[3,9]},
