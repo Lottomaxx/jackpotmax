@@ -1,5 +1,6 @@
 {
   "mittwoch": [
+{"datum":"09.12.2026","zahlen":[1,25,26,32,41,49],"superzahl":2},     
 {"datum":"02.12.2026","zahlen":[6,8,11,20,26,36],"superzahl":5},    
 {"datum":"25.11.2026","zahlen":[3,6,14,16,24,43],"superzahl":6},     
 {"datum":"18.11.2026","zahlen":[7,8,10,12,13,42],"superzahl":3},    
@@ -34,8 +35,7 @@
 {"datum":"29.04.2026","zahlen":[1,15,25,37,43,47],"superzahl":4},
 {"datum":"22.04.2026","zahlen":[15,26,27,35,42,47],"superzahl":5},
 {"datum":"15.04.2026","zahlen":[3,17,25,28,40,42],"superzahl":0},
-{"datum":"08.04.2026","zahlen":[2,5,14,16,23,36],"superzahl":8},
-{"datum":"01.04.2026","zahlen":[8,10,11,14,22,48],"superzahl":1}
+{"datum":"08.04.2026","zahlen":[2,5,14,16,23,36],"superzahl":8}
   ],
   "samstag": [
 {"datum":"05.12.2026","zahlen":[25,27,28,37,40,42],"superzahl":6},    
